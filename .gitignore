@@ -1,0 +1,39 @@
+# ===== Segredos =====
+**/.env
+sentinela-api/.env
+sentinela/lib/core/config/secrets.dart
+
+# ===== Flutter / Dart (app em sentinela/) =====
+sentinela/.dart_tool/
+sentinela/.flutter-plugins
+sentinela/.flutter-plugins-dependencies
+sentinela/build/
+sentinela/pubspec.lock
+**/*.iml
+
+# ===== Python (backend em sentinela-api/) =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.db
+*.sqlite3
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# ===== IDE / SO =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ===== Artefatos temporarios =====
+docs/relpg-*.jpg
+docs/_*.jpg
+# Mockups da versao antiga (substituidos pelos v7); pode apagar manualmente:
+docs/mockups/02_detalhe_foco.png
+docs/mockups/03_alertas_evacuacao.png
+docs/mockups/04_painel_replay.png
+docs/mockups/05_reportar.png
+docs/mockups/06_ocorrencias_despacho.png

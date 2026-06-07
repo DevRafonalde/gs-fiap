@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sentinela — Status de Entrega · Global Solution FIAP</title>
+<style>
+  :root{ --magenta:#ED145B; --ink:#0A0A0A; --soft:#15151A; --line:#2A2A33; --muted:#A0A0AC; --safe:#2BD0A6; }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  body{ background:var(--ink); color:#fff; font-family:'Segoe UI',Arial,Helvetica,sans-serif; line-height:1.5; padding:48px 20px; }
+  .page{ max-width:900px; margin:0 auto; }
+  .topbar{ height:6px; width:120px; background:var(--magenta); border-radius:3px; margin-bottom:22px; }
+  .kicker{ text-transform:uppercase; letter-spacing:3px; font-size:12px; color:var(--magenta); font-weight:800; }
+  h1{ font-size:46px; font-weight:900; letter-spacing:-1px; text-transform:uppercase; margin:6px 0 4px; }
+  .sub{ color:var(--muted); font-size:15px; max-width:640px; }
+  .meta{ display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
+  .tag{ border:1px solid var(--line); border-radius:999px; padding:6px 14px; font-size:12px; font-weight:700; color:#ddd; text-transform:uppercase; letter-spacing:1px; }
+  .tag.m{ background:var(--magenta); border-color:var(--magenta); color:#fff; }
+  h2{ text-transform:uppercase; letter-spacing:1.5px; font-size:15px; font-weight:800; margin:36px 0 14px; padding-left:12px; border-left:4px solid var(--magenta); }
+  .grid{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .card{ background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
+  .card h3{ font-size:13px; text-transform:uppercase; letter-spacing:1px; margin-bottom:12px; color:var(--muted); }
+  ul{ list-style:none; }
+  li{ font-size:14px; padding:7px 0 7px 26px; position:relative; border-bottom:1px solid rgba(255,255,255,.05); }
+  li:last-child{ border-bottom:none; }
+  li.ok::before{ content:"✓"; position:absolute; left:0; color:var(--safe); font-weight:900; }
+  li.todo::before{ content:"●"; position:absolute; left:2px; color:var(--magenta); font-size:11px; top:11px; }
+  .steps{ counter-reset:s; }
+  .steps li{ padding-left:42px; padding-top:10px; padding-bottom:10px; }
+  .steps li::before{ counter-increment:s; content:counter(s); position:absolute; left:0; top:8px; width:26px; height:26px; background:var(--magenta); color:#fff; border-radius:50%; font-weight:800; font-size:13px; display:flex; align-items:center; justify-content:center; }
+  .who{ display:inline-block; font-size:10px; font-weight:800; text-transform:uppercase; letter-spacing:1px; padding:2px 8px; border-radius:6px; margin-left:8px; vertical-align:middle; }
+  .who.time{ background:rgba(237,20,91,.18); color:#ff7da6; border:1px solid rgba(237,20,91,.4); }
+  .who.feito{ background:rgba(43,208,166,.15); color:var(--safe); border:1px solid rgba(43,208,166,.4); }
+  .deadline{ margin-top:32px; background:linear-gradient(90deg, rgba(237,20,91,.18), transparent); border:1px solid var(--magenta); border-radius:14px; padding:18px 22px; }
+  .deadline b{ color:var(--magenta); font-size:20px; }
+  footer{ margin-top:40px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:12px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; }
+  .logo{ font-weight:900; letter-spacing:2px; }
+  .logo span{ color:var(--magenta); }
+  @media(max-width:640px){ .grid{ grid-template-columns:1fr; } h1{ font-size:34px; } }
+  @media print{ body{ background:#fff; color:#000; } .card,.deadline{ background:#fafafa; } .sub,.muted,.card h3,footer{ color:#444; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topbar"></div>
+  <div class="kicker">Global Solution · Space Connect · Turma 3SIOA</div>
+  <h1>Sentinela</h1>
+  <p class="sub">Olhos de satélite contra o fogo. Plataforma híbrida (mobile + web) que transforma dados de satélite da NASA em alertas acionáveis de queimadas, conectando <b>satélite + cidadão + defesa civil</b> num único ciclo de resposta.</p>
+  <div class="meta">
+    <span class="tag m">Flutter</span>
+    <span class="tag">FastAPI</span>
+    <span class="tag">NASA FIRMS / EONET / GIBS</span>
+    <span class="tag">Open-Meteo</span>
+    <span class="tag">OpenStreetMap</span>
+    <span class="tag">PT · EN · ES · FR</span>
+  </div>
+
+  <h2>Status dos 4 entregáveis</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Pronto</h3>
+      <ul>
+        <li class="ok">App Flutter — compila limpo + 10/10 testes</li>
+        <li class="ok">Backend FastAPI (JWT, reportes, ocorrências, proxy FIRMS)</li>
+        <li class="ok">Relatório Técnico (PDF, todas as seções)</li>
+        <li class="ok">BPMN + arquitetura + mockups</li>
+        <li class="ok">README + CI (GitHub Actions)</li>
+        <li class="ok">Roteiros dos 2 vídeos</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Falta (reta final)</h3>
+      <ul>
+        <li class="todo">Gravar Vídeo Pitch (≤3 min)</li>
+        <li class="todo">Gravar Vídeo Técnico (≤3 min)</li>
+        <li class="todo">Subir no YouTube (não listado)</li>
+        <li class="todo">Push no GitHub (repo já criado)</li>
+        <li class="todo">Colar 3 links (vídeos + repo) no README e Relatório §9</li>
+        <li class="todo">Gerar .ZIP e enviar na FIAP On</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>Passos para finalizar</h2>
+  <ul class="steps">
+    <li>Rodar backend (Python 3.12) + app no Chrome para a demo com dados reais da NASA <span class="who time">time</span></li>
+    <li>Gravar os 2 vídeos seguindo <b>docs/Roteiros_Videos.md</b> e publicar no YouTube (não listado) <span class="who time">time</span></li>
+    <li>Push no GitHub e colar os 3 links no README e no Relatório §9 <span class="who time">time</span></li>
+    <li>Gerar o .ZIP (<b>git archive</b>) e enviar na plataforma FIAP On <span class="who time">time</span></li>
+  </ul>
+
+  <div class="deadline">
+    Prazo de entrega: <b>09/06/2026</b> — sem tolerância de atraso. Enviar o .ZIP com todos os itens na FIAP On.
+  </div>
+
+  <footer>
+    <span class="logo">SENTINELA <span>·</span> FIAP</span>
+    <span>Tecnologia espacial aplicada ao monitoramento ambiental · 2026</span>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - SECRET_KEY=${SECRET_KEY:-dev-secret-change-me}
+      - DATABASE_URL=sqlite:///./sentinela.db
+      - FIRMS_MAP_KEY=${FIRMS_MAP_KEY:-}
+      - CORS_ORIGINS=*
+    volumes:
+      - ./app:/code/app

@@ -1,0 +1,19 @@
+# Blueprint de deploy no Render (https://render.com) - plano gratuito.
+# Apos conectar o repo, o Render le este arquivo e cria o servico.
+services:
+  - type: web
+    name: sentinela-api
+    runtime: python
+    rootDir: sentinela-api
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true        # Render gera um segredo forte
+      - key: FIRMS_MAP_KEY
+        sync: false                # cole sua chave no painel do Render
+      - key: CORS_ORIGINS
+        value: "*"
+      - key: ACCESS_TOKEN_EXPIRE_MINUTES
+        value: "720"

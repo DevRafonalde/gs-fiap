@@ -1,0 +1,50 @@
+name: sentinela
+description: "Sentinela - Monitoramento de queimadas em tempo real com dados de satelite da NASA FIRMS."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # HTTP / dados
+  http: ^1.2.2
+
+  # Mapa e geolocalizacao
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  geolocator: ^13.0.1
+
+  # Estado
+  provider: ^6.1.2
+
+  # Graficos do dashboard
+  fl_chart: ^0.69.0
+
+  # UI / design system
+  google_fonts: ^6.2.1
+  lucide_icons_flutter: ^3.1.11
+  shimmer: ^3.0.0
+  flutter_animate: ^4.5.0
+
+  # Utilitarios
+  intl: ^0.20.2
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
